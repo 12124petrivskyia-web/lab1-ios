@@ -1,0 +1,19 @@
+# Xcode
+build/
+DerivedData/
+*.xcworkspace
+*.xcuserdata
+xcuserdata/
+*.xcuserstate
+
+# macOS
+.DS_Store
+
+# Archives
+*.xcarchive
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Локальні файли середовища
+.env
