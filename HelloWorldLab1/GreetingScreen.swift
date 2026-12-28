@@ -3,7 +3,7 @@ import SwiftUI
 struct GreetingScreen: View {
     @State private var showDetails = false
 
-    private let greeting = "Hello word"
+    private let greeting = "Привіт, iOS!"
     private let technologies = ["SwiftUI", "Xcode", "Git"]
 
     var body: some View {
