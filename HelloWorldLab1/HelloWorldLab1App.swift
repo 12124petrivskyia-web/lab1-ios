@@ -1,9 +1,9 @@
 import SwiftUI
 
-/// Точка входу в застосунок.
-/// SwiftUI автоматично створює вікно з ContentView під час запуску.
 @main
 struct HelloWorldLab1App: App {
+    @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
+
     var body: some Scene {
         WindowGroup {
             ContentView()

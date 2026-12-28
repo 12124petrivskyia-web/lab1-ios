@@ -10,6 +10,7 @@
 		1A0000000000000000000001 /* HelloWorldLab1App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0000000000000000000001 /* HelloWorldLab1App.swift */; };
 		1A0000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0000000000000000000002 /* ContentView.swift */; };
 		1A0000000000000000000003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2A0000000000000000000003 /* Assets.xcassets */; };
+		1A0000000000000000000005 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0000000000000000000006 /* AppDelegate.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -17,6 +18,7 @@
 		2A0000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		2A0000000000000000000003 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		2A0000000000000000000004 /* HelloWorldLab1.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HelloWorldLab1.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2A0000000000000000000006 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -43,6 +45,7 @@
 			children = (
 				2A0000000000000000000001 /* HelloWorldLab1App.swift */,
 				2A0000000000000000000002 /* ContentView.swift */,
+				2A0000000000000000000006 /* AppDelegate.swift */,
 				2A0000000000000000000003 /* Assets.xcassets */,
 			);
 			path = HelloWorldLab1;
@@ -127,6 +130,7 @@
 			files = (
 				1A0000000000000000000001 /* HelloWorldLab1App.swift in Sources */,
 				1A0000000000000000000002 /* ContentView.swift in Sources */,
+				1A0000000000000000000005 /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
